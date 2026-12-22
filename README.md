@@ -2,10 +2,11 @@
 
 The .NET library for the [TensorAI](https://tensorai.co) API. It also works with your own server, or an engine on your computer.
 
-> **Coming soon.** The TensorAI API isn't open yet, and this library isn't on NuGet yet. Until then, you can use a copy of this repo with any other server.
+It isn't on NuGet yet, so clone it next to your project, then add it from your project's folder:
 
 ```bash
-dotnet add package TensorAI
+git clone https://github.com/tensorai-co/tensorai-dotnet ../tensorai-dotnet
+dotnet add reference ../tensorai-dotnet/src/TensorAI.csproj
 ```
 
 Get a key from your TensorAI dashboard, then set it:

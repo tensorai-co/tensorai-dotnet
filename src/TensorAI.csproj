@@ -6,22 +6,17 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <!-- The OpenAI package marks its Responses client as experimental. -->
-    <NoWarn>$(NoWarn);OPENAI001</NoWarn>
     <PackageId>TensorAI</PackageId>
     <Version>0.1.0</Version>
     <Authors>TensorAI</Authors>
     <Description>The .NET library for the TensorAI API</Description>
-    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://tensorai.co</PackageProjectUrl>
     <RepositoryUrl>https://github.com/tensorai-co/tensorai-dotnet</RepositoryUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="OpenAI" Version="2.15.0" />
-    <!-- OpenAI 2.15.0 asks for a version with known security holes (CVE-2026-128145 and CVE-2026-136570). -->
-    <PackageReference Include="System.Text.Json" Version="10.0.16" />
     <None Include="../README.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 
